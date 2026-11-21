@@ -67,7 +67,7 @@ export const TIERS = [
       {
         name: 'Premiere Home Watch',
         thumb: '/images/ventures/photos/premiere-home-watch.jpg',
-        role: 'Founder / Palm Beach',
+        role: 'Founder',
         url: 'https://roseberryproperties.com/premierehomewatch',
         logo: '',
         description: 'White-glove, discreet, full-service concierge for high-end clientele — lifestyle services for themselves and their residences while they are away.'

@@ -49,9 +49,11 @@ const SCALE_BROWN = '#413a37';
 // order is read rather than scanned.
 const VERBS = ['Think', 'Lead', 'Try', 'Stay'];
 
+// Married and Dad came out. Both counted a private life — years married, and
+// a figure that was literally the eldest child's age — on a page anyone can
+// find. Nothing here now describes anyone but Jeremy.
 const SCALE = [
-  { value: '19', unit: 'yrs', label: 'Married' },
-  { value: '15', unit: 'yrs', label: 'Dad' },
+  { value: '7', unit: '', label: 'Businesses' },
   { value: '20', unit: 'yrs', label: 'Investing' },
   // No number to count to. The point of the last one is that it does not stop.
   { value: '\u221e', unit: '', label: 'Entrepreneur', endless: true }
@@ -270,7 +272,7 @@ export default function HomePage({ onContactClick }) {
       >
         Built
       </span>
-      <div className="relative max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-y-12 gap-x-8">
+      <div className="relative max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-y-12 gap-x-8">
         {SCALE.map((s) => (
           <div key={s.label}>
             <div className="display" style={{ color: PRIMARY, fontSize: 'clamp(2.8rem, 6vw, 4.6rem)', lineHeight: 1 }}>

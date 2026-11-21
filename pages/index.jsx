@@ -52,7 +52,7 @@ const META = {
   about: {
     title: `${company.name} — About`,
     description:
-      'Husband and dad first. Then seven companies across two tiers — real estate and capital markets — and what sits underneath all of it.'
+      'Seven companies across two tiers — real estate and capital markets — and what sits underneath all of it.'
   },
   realestate: {
     title: `${company.name} — Real Estate`,

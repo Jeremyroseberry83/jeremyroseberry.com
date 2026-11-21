@@ -13,13 +13,13 @@ const SIXES = [
     eyebrow: 'Principle',
     title: 'Faith',
     body:
-      'God is first. Church is the center of our world, and our creativity and influence in every sphere flows from it.'
+      'God is first, and my creativity and influence in every sphere flows from that.'
   },
   {
     eyebrow: 'Foundation',
     title: 'Family',
     body:
-      'Married 18 years to Kourtney. Two teenagers. They teach me more about leadership than any conference. Family stability is the ultimate competitive advantage.'
+      'They teach me more about leadership than any conference. Family stability is the ultimate competitive advantage.'
   },
   {
     eyebrow: 'Practice',
