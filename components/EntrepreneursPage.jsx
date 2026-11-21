@@ -1,7 +1,6 @@
 import React from 'react';
 import VerbQuote from './VerbQuote';
 import { ArrowUpRight, Play } from 'lucide-react';
-import ValueStatement from './ValueStatement';
 import WhereIWork from './WhereIWork';
 import {
   PageTopBand,
@@ -86,13 +85,19 @@ export default function EntrepreneursPage({ onContactClick }) {
       <PageTopBand
         eyebrow="About"
         title="Jeremy"
-        subtitle="There are only two roles in my life that make me “unique”, and I am not looking to replace myself in either one. Every other position, somebody else will eventually do."
+        subtitle={
+          <>
+            Add value to people
+            <br />
+            Solve complex problems
+            <br />
+            Add enterprise value.
+          </>
+        }
         subtitleWidth="62ch"
         portrait="/images/portraits/about.jpg"
         tone="deep"
       />
-
-      <ValueStatement />
 
       <WhereIWork variant="display" only="Capital Markets" />
 
