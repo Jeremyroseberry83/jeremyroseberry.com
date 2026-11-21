@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import TryBlock from './TryBlock';
 import PodcastLaunch from './PodcastLaunch';
-import { Button, CountUp, PRIMARY, SECONDARY, INK } from './ui';
+import { Button, SECONDARY, INK } from './ui';
 import { company, cta } from '../site.config';
 
 /**
@@ -27,8 +27,6 @@ import { company, cta } from '../site.config';
  * Sizes are in vw for the same reason: 1vw is 1% of the artwork's width, so
  * the type scales with the composition instead of drifting out of it.
  */
-/** Brown for type on the gold band — 4.95:1, where the artwork's own is 2.8:1. */
-const SCALE_BROWN = '#413a37';
 
 /** Every figure is Jeremy's own claim. Nothing estimated or rounded up. */
 // Think, Lead, Try, Stay. The fourth slot was Scale, then Grow, then Learn —
@@ -51,48 +49,7 @@ const VERBS = ['Think', 'Lead', 'Try', 'Stay'];
 
 // Married and Dad came out. Both counted a private life — years married, and
 // a figure that was literally the eldest child's age — on a page anyone can
-// find. Nothing here now describes anyone but Jeremy.
-const SCALE = [
-  { value: '7', unit: '', label: 'Businesses' },
-  { value: '20', unit: 'yrs', label: 'Investing' },
-  // No number to count to. The point of the last one is that it does not stop.
-  { value: '\u221e', unit: '', label: 'Entrepreneur', endless: true }
-];
 
-/**
- * The infinity figure. Its own observer rather than CountUp's, because it
- * fades over 2.4s against the numbers' 1.6s and then keeps breathing — a
- * symbol that means "no end" should not settle the way a count does.
- */
-function Endless() {
-  const ref = useRef(null);
-  const [on, setOn] = useState(false);
-
-  useEffect(() => {
-    const node = ref.current;
-    if (!node) return undefined;
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setOn(true);
-      return undefined;
-    }
-    const io = new IntersectionObserver(
-      ([e]) => {
-        if (!e.isIntersecting) return;
-        setOn(true);
-        io.disconnect();
-      },
-      { threshold: 0.5 }
-    );
-    io.observe(node);
-    return () => io.disconnect();
-  }, []);
-
-  return (
-    <span ref={ref} className={`endless${on ? ' is-on' : ''}`} aria-label="Always">
-      &#8734;
-    </span>
-  );
-}
 
 
 export default function HomePage({ onContactClick }) {
@@ -252,45 +209,9 @@ export default function HomePage({ onContactClick }) {
       </h2>
     </section>
 
-    {/* The figures, directly under the hero. The home page is no longer a pure
-        doorway — four numbers give a visitor the scale of the thing before
-        they choose a page, and they read in about three seconds, which is all
-        the attention a hero hands off. The company list lives on
-        Entrepreneurs, where someone who wants that detail has already gone
-        looking for it. */}
-    <section className="relative overflow-hidden px-6 py-16 md:py-24" style={{ backgroundColor: SECONDARY }}>
-      <span
-        aria-hidden="true"
-        className="watermark absolute hidden md:block"
-        style={{
-          left: '-2%',
-          top: '50%',
-          transform: 'translateY(-50%)',
-          fontSize: 'clamp(5rem, 15vw, 13rem)',
-          color: 'rgba(255,255,255,0.22)'
-        }}
-      >
-        Built
-      </span>
-      <div className="relative max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-y-12 gap-x-8">
-        {SCALE.map((s) => (
-          <div key={s.label}>
-            <div className="display" style={{ color: PRIMARY, fontSize: 'clamp(2.8rem, 6vw, 4.6rem)', lineHeight: 1 }}>
-              {s.endless ? <Endless /> : <CountUp end={Number(s.value)} duration={1600} />}
-              {s.unit && <span style={{ fontSize: '0.42em', marginLeft: 6, letterSpacing: '0.06em', color: SCALE_BROWN }}>{s.unit}</span>}
-            </div>
-            <span aria-hidden="true" style={{ display: 'block', width: 34, height: 2, backgroundColor: '#ffffff', margin: '16px 0' }} />
-            <p style={{ color: SCALE_BROWN, fontSize: 14.5, lineHeight: 1.6, fontWeight: 500 }}>{s.label}</p>
-          </div>
-        ))}
-      </div>
-    </section>
-
-    {/* One dated announcement, directly under the figures. This is the whole
-        content layer for now, and a single announcement is the honest size
-        for it — a nav tab called Resources containing one unlaunched thing
-        claimed more than exists. The capture starts building the list four
-        months before launch, which is the point. */}
+    {/* One dated announcement. This is the whole content layer for now, and a
+        single announcement is the honest size for it — a nav tab called
+        Resources containing one unlaunched thing claimed more than exists. */}
     <TryBlock />
 
     <PodcastLaunch />
