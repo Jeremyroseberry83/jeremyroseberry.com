@@ -40,7 +40,7 @@ export const TIERS = [
         role: 'Strategic Partner',
         url: 'https://accessglobal.co',
         logo: '/images/logos/access-global.png',
-        description: 'The full alternative spectrum across twenty-five countries. All asset classes, all directions.'
+        description: 'A vertical I advise in as a strategic partner. The full alternative spectrum across twenty-five countries — all asset classes, all directions.'
       },
       {
         name: '4IR Studios',
@@ -155,7 +155,7 @@ function WhereIWorkDisplay({ only, heading = true }) {
               maxWidth="62ch"
               eyebrow="Business tiers"
               title="What I’m Building"
-              intro="Two tiers, seven companies. Just a simple serial entrepreneur. No, it is never perfect — but on my best days I like to think it is all vertically integrated."
+              intro="Two tiers of business — that on my best days I like to think is all vertically integrated."
             />
           </div>
         </div>
@@ -287,7 +287,7 @@ function WhereIWorkGrid() {
               maxWidth="60ch"
               eyebrow="Business tiers"
               title="What I’m Building"
-              intro="Two tiers, seven companies. Just a simple serial entrepreneur. No, it is never perfect — but on my best days I like to think it is all vertically integrated."
+              intro="Two tiers of business — that on my best days I like to think is all vertically integrated."
             />
 
             <div className="mt-14 space-y-12">

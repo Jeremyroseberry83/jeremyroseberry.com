@@ -65,10 +65,11 @@ const FOR_WHOM = {
   'Access Global': {
     who: 'Institutions and family offices deploying across borders',
     points: [
+      'A vertical I advise in as a strategic partner',
       'All asset classes, all countries, all directions',
       'Private equity, private credit, real estate, venture, hedge funds, structured products, M&A and digital assets',
       'Twenty-five countries of private markets access on one platform',
-      'The more complex the asset class or the geography, the more valuable we become'
+      'The more complex the asset class or the geography, the more valuable the platform becomes'
     ]
   },
   'The 4IR Group': {
